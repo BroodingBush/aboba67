@@ -22,7 +22,7 @@ for line in lines:
 
 #print(s)
 
-sn={}
+#sn={}
 for g, z in s.items():
     v1=z[0]/z[2]
     v2=z[1]/z[2]
